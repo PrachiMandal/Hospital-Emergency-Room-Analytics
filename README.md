@@ -23,7 +23,7 @@ This project transforms raw ER encounter records into a consolidated, executive-
 
 ## Dashboard Preview
 
-![Hospital Emergency Room Dashboard]()
+![Hospital Emergency Room Dashboard](dashboard%20preview.png)
 
 ## Workbook Structure
 
@@ -37,20 +37,3 @@ This project transforms raw ER encounter records into a consolidated, executive-
 - **Microsoft Excel** (Pivot Tables, Pivot Charts, Slicers, Report Connections)
 - **Data Cleaning & Structuring** (Standardizing text fields, date formatting, and helper columns for age grouping and 30-minute wait thresholds)
 - **Dashboard Design** (KPI cards, linked visuals, hyperlink sheet navigation, and custom chart formatting)
-
-## How to Use
-
-1. Clone or download this repository and open **`Hospital Emergency Room Dashboard.xlsx`** in Microsoft Excel (desktop application recommended for full slicer and chart interactivity).
-2. To update the dashboard after adding or modifying records in the source table, navigate to **Data → Refresh All**.
-3. Use the **Year** and **Month** slicers to filter all KPIs and charts simultaneously.
-4. Click any daily trend visual to navigate to its detailed view, and use the Home icon to return to the main dashboard.
-
-## Data Privacy
-
-Ensure the dataset used in this repository is anonymized or synthetic and contains no Protected Health Information (PHI) or real patient identifiers.
-
-## Future Enhancements
-
-- Automate data ingestion and transformation using Power Query.
-- Build a multi-table data model or migrate the reporting layer to Power BI for scalable executive sharing.
-- Add shift-level or hourly arrival heatmaps to refine staffing schedules during peak periods.
